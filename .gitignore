@@ -1,0 +1,52 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Local configuration (contains machine-specific SDK paths)
+local.properties
+
+# Keystores & signing secrets
+*.jks
+*.keystore
+keystore.properties
+
+# ProGuard / R8
+proguard/
+
+# Log files
+*.log
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+.navigation/
+captures/
+
+# External native build
+.externalNativeBuild/
+.cxx/
+
+# OS-generated junk
+.DS_Store
+Thumbs.db
+desktop.ini
